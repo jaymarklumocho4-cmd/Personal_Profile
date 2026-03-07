@@ -67,6 +67,10 @@
                         <input type="checkbox" class="form-check-input" id="option4" name="hobbies[]" value="Basketball">
                         <label class="form-check-label" for="option4">Basketball</label>
                     </div>
+                     <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="option4" name="hobbies[]" value="Travel">
+                        <label class="form-check-label" for="option4">Travel</label>
+                    </div>
                 </div>
 
                 <div class="mb-3">
