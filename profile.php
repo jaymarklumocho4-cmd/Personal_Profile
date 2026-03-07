@@ -86,6 +86,9 @@ if (!empty($tempname)) {
             font-size: 0.9em;
             margin-right: 5px;
         }
+         .back-btn:hover {
+            background-color: #0056b3;
+        }
     </style>
 </head>
 <body>
@@ -134,7 +137,9 @@ if (!empty($tempname)) {
             <?php echo nl2br($bio); ?>
         </p>
     </div>
+       <a href="index.php" class="back-btn">Go Back to Form</a>
 </div>
 
 </body>
 </html>
+
